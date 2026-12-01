@@ -329,11 +329,17 @@ ASALocalRun/
 # MFractors (Xamarin productivity tool) working folder 
 .mfractor/
 
-# Dist (BuildBundlerMinifier)
+# Distributables
 /wwwroot/dist
 
-# Libraries (LibMan)
+# Libraries
 /wwwroot/libs
 
-# Styles (Web Compiler)
+# Styles
 /wwwroot/css/site.css
+
+# Scripts
+/wwwroot/scripts/*.js
+/wwwroot/scripts/*.js.map
+/wwwroot/service-worker.js
+/wwwroot/service-worker.js.map
