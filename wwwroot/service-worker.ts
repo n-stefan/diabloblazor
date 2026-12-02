@@ -12,8 +12,8 @@ async function onInstall(event: /*ExtendableEvent*/any): Promise<void> {
     await caches.open(cacheName).then(cache => cache.addAll([
         '_framework/blazor.webassembly.js',
         '_framework/dotnet.js',
-        '_framework/dotnet.native.js',
-        '_framework/dotnet.runtime.js',
+        //'_framework/dotnet.native.js',
+        //'_framework/dotnet.runtime.js',
         'index.html',
         'dist/decode.min.js',
         'dist/external.min.css',
