@@ -343,3 +343,5 @@ ASALocalRun/
 /wwwroot/scripts/*.js.map
 /wwwroot/service-worker.js
 /wwwroot/service-worker.js.map
+/wwwroot/service-worker.published.js
+/wwwroot/service-worker.published.js.map
